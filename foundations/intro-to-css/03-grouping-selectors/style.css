@@ -1,1 +1,18 @@
 /* Add CSS Styling */
+
+.first-button {
+    background-color: black;
+    color: white;
+}
+
+.second-button {
+    background-color: yellow;
+}
+
+.first-button, .second-button {
+    font-family: Helvetiva, "Times New Roman", sans-serif;
+    font-size: 28px;    
+}
+
+
+
