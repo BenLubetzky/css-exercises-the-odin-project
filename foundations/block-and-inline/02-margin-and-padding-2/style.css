@@ -27,6 +27,6 @@ body {
 button {
   background: white;
   display: block;
-  padding: 10px;
+  padding: 8px 24px;
   margin: 0 auto;
 }
